@@ -1,1 +1,1 @@
-We also refer to x,y plots as profile (static) and strip charts (scrolling). 
+We also refer to x,y plots as profile plots (static) and strip charts (scrolling). 
