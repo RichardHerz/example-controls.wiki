@@ -1,8 +1,8 @@
 **Introduction**
 
-Canvas graphics can be used to display any type of bit-mapped graphics, or vector-graphics mapped to a bit-map. 
+HTML canvas element graphic can be used to display any type of bit-mapped graphics, or vector-graphics mapped to a bit-map. 
 
-Currently, we are using HTML canvas element graphics for space-time plots. This type of plot is used to show a variable value that changes as a function of time and one space dimension. The variable value is encoded as an RGB color and placed at an x,y coordinate position corresponding to its location in time and space. 
+Currently, we are using canvas graphics for space-time plots. This type of plot is used to show a variable value that changes as a function of time and one space dimension. The variable value is encoded as an RGB color and placed at an x,y coordinate position corresponding to its location in time and space. 
 
 A variable that changes in two space dimensions but not in time can also be represented in the same type of plot, with the second space dimension replacing time.
 
