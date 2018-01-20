@@ -1,1 +1,13 @@
-Currently, we are using HTML canvas element graphics for space-time plots. 
+*Introduction* 
+
+Canvas graphics can be used to display any type of bit-mapped graphics, or vector-graphics mapped to a bit-map. 
+
+Currently, we are using HTML canvas element graphics for space-time plots. This type of plot is used to show a variable value changing as a function of time and one space dimension. The variable value is encoded as an RGB color. A variable that changes in two space dimensions but not in time can also be represented in the same type of plot, with the second space dimension replacing time.
+
+The graphic or plot can be static or can change dynamically with real, display time. For space-time plots changing dynamically, older space data are dropped at each display time step and newer space data are added at the other side of the plot.
+
+Canvas graphics could be used to display x,y data plots, however, we use the flot.js library in our projects to display x,y plots. See the wiki page on x,y plots. 
+
+
+
+
