@@ -12,15 +12,14 @@ Canvas graphics could be used to display x,y data plots, however, we use the flo
 
 **Pixels and canvas elements**
 
+Canvas elements need special attention when specifying their width and height in pixels. Their width and height should only be specified as attributes in the HTML canvas element tag with no units (e.g., width="500"), and not in CSS. Width and height values set in CSS for canvas elements appear to be ignored. If not specified in the canvas tag, the defaults of 300 wide and 150 high are assigned.
 
+Colored rectangles are placed on the canvas using the context.fillRect statement, e.g., context.fillRect(x,y,xSize,ySize). In this example, x and y specify the horizontal and vertical positions, respectively, of the top-left corner of the rectangle from the top-left corner of the canvas. Here, xSize and ySize specify the horizontal and vertical size of the colored rectangle in pixels. 
+
+For complete coverage of the canvas with rectangles over a space-time plot with time on the horizontal axis, for example, xSize should equal to the canvas width divided by the number of times (vertical columns) to be plotted. Then ySize would be equal to the canvas height divided by the number of space divisions (horizontal rows). 
 
 **Current data array structure** 
 
 Data values are stored in a 3D array. For our current space-time plots, the first index specifies the variable. The second index specifies the horizontal position in terms of number of pixels horizontally across the canvas. The third index specifies the vertical position in terms of the number of pixels vertically across the canvas. The value contained in the array location specified by three index values is the value of the specified variable at the specified location. In our current space-time plots, during plotting, a corresponding RGB value is computed and then a rectangle is placed on the canvas at the specified location. 
 
 These index assignments are those currently in use. A different assignment could be made, e.g., the last array index could specify the variable. We haven't determined whether or not there is a speed advantage with Javascript for alternate index assignments. 
-
-
-
-
-
