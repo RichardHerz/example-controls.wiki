@@ -23,3 +23,7 @@ For complete coverage of the canvas with rectangles over a space-time plot with 
 Data values are stored in a 3D array. For our current space-time plots, the first index specifies the variable. The second index specifies the horizontal position in terms of number of pixels horizontally across the canvas. The third index specifies the vertical position in terms of the number of pixels vertically down the canvas. The value contained in the array location specified by three index values is the value of the specified variable at the specified location. In our current space-time plots, during plotting, a corresponding RGB value is computed and then a rectangle is placed on the canvas at the specified location. 
 
 These index assignments are those currently in use. A different assignment could be made, e.g., the last array index could specify the variable. We haven't determined whether or not there is a speed advantage with Javascript for alternate index assignments. 
+
+**Variable value span and units** 
+
+See the process_plot_info.js file for information about the axes min and max values and the units.
