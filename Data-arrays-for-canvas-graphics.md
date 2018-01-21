@@ -16,7 +16,9 @@ Canvas graphics could be used to display x,y data plots, however, we use the flo
 
 **Current data array structure** 
 
-Data values are stored in a 3D array. For our current space-time plots, the first index specifies the variable whose values are to be shown in the plot. On a space-time plot, only one variable value can be shown, so multiple variables, as specified by different value of the first index, would be used in multiple space-time plots on the same web page. The second index specifies the horizontal position in terms of number of pixels horizontally across the canvas. The third index specifies the vertical position in terms of the number of pixels vertically across the canvas. The value contained in the array location specified by three index values is the value of the specified variable at the specified location. In our current space-time plots, during plotting, a corresponding RGB value is computed and then a rectangle is placed on the canvas at the specified location. 
+Data values are stored in a 3D array. For our current space-time plots, the first index specifies the variable. The second index specifies the horizontal position in terms of number of pixels horizontally across the canvas. The third index specifies the vertical position in terms of the number of pixels vertically across the canvas. The value contained in the array location specified by three index values is the value of the specified variable at the specified location. In our current space-time plots, during plotting, a corresponding RGB value is computed and then a rectangle is placed on the canvas at the specified location. 
+
+These index assignments are those currently in use. A different assignment could be made, e.g., the last array index could specify the variable. We haven't determined whether or not there is a speed advantage with Javascript for alternate index assignments. 
 
 
 
