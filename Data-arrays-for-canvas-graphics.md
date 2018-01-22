@@ -24,6 +24,6 @@ Data values are stored in a 3D array. For our current space-time plots, the firs
 
 These index assignments are those currently in use. A different assignment could be made, e.g., the last array index could specify the variable. We haven't determined whether or not there is a speed advantage with Javascript for alternate index assignments. 
 
-**Variable value span and units** 
+**Plot information** 
 
-See the process_plot_info.js file for information about the axes min and max values and the units.
+The object plotsObj, which is defined in the file process_plot_info.js, contains information about plots to be placed on a web page. The object plotsObj contains one or more top-level child objects, each of which contains other objects, some of whom themselves contain child objects. Each plot to be placed on a page is specified by one of the top-level children of the parent plotsObj object. The information contained by a top-level child object includes the minimum and maximum values of each of the plot axes (x,y,z), axis labels, legend positions, etc. 
