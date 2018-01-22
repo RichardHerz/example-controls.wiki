@@ -6,4 +6,4 @@ The [flot library](http://www.flotcharts.org/) is used for this type of plots. F
 
 **Data array structure** 
 
-Data values are stored in a 3D array. The first index specifies the variable. The second index specifies the number of a "data point" in a sequence of data points. The third index specifies the axis. A value of 0 for the third index specifies the horizontal (x) axis, whereas a value of 1 specifies the vertical (y) axis. The value stored at the array location specified by the three index values is the x variable value (third index = 0) or the y variable value (third index = 1).
+Data values are stored in a 3D array. The first index specifies the variable. The second index specifies the number of a "data point" (x,y value pair) in a sequence of data points. The third index specifies the axis. A value of 0 for the third index specifies the horizontal (x) axis, whereas a value of 1 specifies the vertical (y) axis. The value stored at the array location specified by the three index values is the x variable value (third index = 0) or the y variable value (third index = 1).
