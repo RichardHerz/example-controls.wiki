@@ -12,7 +12,7 @@ The graphic or plot can be static or can change dynamically with real, display t
 
 Canvas elements need special attention when specifying their width and height in pixels. Their width and height should only be specified as attributes in the HTML canvas element tag with no units (e.g., width="500"), and not in CSS. Width and height values set in CSS for canvas elements appear to be ignored. If not specified in the canvas tag, the defaults of 300 wide and 150 high are assigned.
 
-Colored rectangles are placed on the canvas using the context.fillRect statement, e.g., context.fillRect(x,y,xSize,ySize). In this example, x and y specify the horizontal and vertical positions, respectively, of the top-left corner of the rectangle from the top-left corner of the canvas. Here, xSize and ySize specify the horizontal and vertical size of the colored rectangle in pixels. 
+Colored rectangles are placed on the canvas using the context.fillRect statement, e.g., context.fillRect(x,y,xSize,ySize). In this example, x and y specify the horizontal and vertical positions, respectively, of the top-left corner of the rectangle from the top-left corner of the canvas. Increasing y values are further down the canvas. In this example, xSize and ySize specify the horizontal and vertical size of the colored rectangle in pixels. 
 
 For complete coverage of the canvas with rectangles over a space-time plot with time on the horizontal axis, for example, xSize should equal to the canvas width divided by the number of times (vertical columns) to be plotted. Then ySize would be equal to the canvas height divided by the number of space divisions (horizontal rows). 
 
