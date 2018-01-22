@@ -20,8 +20,12 @@ For complete coverage of the canvas with rectangles over a space-time plot with 
 
 Data values are stored in a 3D array. For our current space-time plots, the first index specifies the variable. The second index specifies the horizontal position in terms of number of pixels horizontally across the canvas. The third index specifies the vertical position in terms of the number of pixels vertically down the canvas. The value contained in the array location specified by three index values is the value of the specified variable at the specified location. In our current space-time plots, during plotting, a corresponding RGB value is computed and then a rectangle is placed on the canvas at the specified location. 
 
-These index assignments are those currently in use. A different assignment could be made, e.g., the last array index could specify the variable. We haven't determined whether or not there is a speed advantage with Javascript for alternate index assignments. 
-
 **Plot information** 
 
 The object plotsObj, which is defined in the file process_plot_info.js, contains information about plots to be placed on a web page. The object plotsObj contains one or more top-level child objects, each of which contains other objects, some of whom themselves contain child objects. Each plot to be placed on a page is specified by one of the top-level children of the parent plotsObj object. The information contained by a top-level child object includes the minimum and maximum values of each of the plot axes (x,y,z), axis labels, legend positions, etc. 
+
+**Alternative data array structures**
+
+The index assignments described above are those currently in use. A different assignment could be made, e.g., the last array index could specify the variable. We haven't determined whether or not there is a speed advantage with Javascript for alternative index assignments. 
+
+Another 3D array structure could also be used. This structure would be like that used here for x,y plots. See the wiki page on x,y plots. The first index would specify the variable. The second index would specify the number of an x,y "data point" in a sequence of data points. The third index would specify
