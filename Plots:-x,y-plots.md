@@ -4,6 +4,8 @@ We also refer to x,y plots as profile plots (static) and strip charts (scrolling
 
 The [flot library](http://www.flotcharts.org/) is used for this type of plots. Flot is a Javascript plotting library for use with the [jQuery library](https://jquery.com/). We also use the [flot axislabels](https://github.com/markrcote/flot-axislabels) project to place labels on the axes. 
 
+There are many other plotting libraries for data visualization available for use with javascript.
+
 Plots can be static or can change dynamically with real, display time. For plots changing dynamically, older data are dropped at each display time step and newer data are added at the other side of the plot. 
 
 **Data array structure** 
